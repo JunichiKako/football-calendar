@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T10:03:44.239Z",
+  "fetchedAt": "2026-12-05T02:10:28.143Z",
   "season": 2026,
   "leagues": [
     {
@@ -8746,7 +8746,7 @@
         {
           "id": 565882,
           "utcDate": "2026-12-04T19:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "stage": "REGULAR_SEASON",
           "homeId": 5,
@@ -13625,7 +13625,7 @@
         {
           "id": 564770,
           "utcDate": "2026-12-04T20:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "homeId": 263,
@@ -13973,20 +13973,6 @@
           "seq": 1
         },
         {
-          "id": 564789,
-          "utcDate": "2026-12-20T00:00:00Z",
-          "status": "SCHEDULED",
-          "matchday": 17,
-          "stage": "REGULAR_SEASON",
-          "homeId": 82,
-          "home": "Getafe CF",
-          "homeCrest": "https://crests.football-data.org/82.png",
-          "awayId": 88,
-          "away": "Levante UD",
-          "awayCrest": "https://crests.football-data.org/88.png",
-          "seq": 0
-        },
-        {
           "id": 564795,
           "utcDate": "2026-12-20T13:00:00Z",
           "status": "TIMED",
@@ -14012,6 +13998,20 @@
           "awayId": 78,
           "away": "Club Atlético de Madrid",
           "awayCrest": "https://crests.football-data.org/78.png",
+          "seq": 1
+        },
+        {
+          "id": 564789,
+          "utcDate": "2026-12-20T17:30:00Z",
+          "status": "TIMED",
+          "matchday": 17,
+          "stage": "REGULAR_SEASON",
+          "homeId": 82,
+          "home": "Getafe CF",
+          "homeCrest": "https://crests.football-data.org/82.png",
+          "awayId": 88,
+          "away": "Levante UD",
+          "awayCrest": "https://crests.football-data.org/88.png",
           "seq": 1
         },
         {
@@ -18798,7 +18798,7 @@
         {
           "id": 558502,
           "utcDate": "2026-12-04T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "homeId": 103,
@@ -23817,7 +23817,7 @@
         {
           "id": 559609,
           "utcDate": "2026-12-04T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 13,
           "stage": "REGULAR_SEASON",
           "homeId": 511,
