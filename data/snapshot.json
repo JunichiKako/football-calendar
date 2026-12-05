@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T02:10:28.143Z",
+  "fetchedAt": "2026-12-05T16:42:51.156Z",
   "season": 2026,
   "leagues": [
     {
@@ -1830,7 +1830,7 @@
         {
           "id": 560676,
           "utcDate": "2026-12-05T12:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "homeId": 61,
@@ -1842,23 +1842,9 @@
           "seq": 1
         },
         {
-          "id": 560673,
-          "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
-          "matchday": 14,
-          "stage": "REGULAR_SEASON",
-          "homeId": 66,
-          "home": "Manchester United FC",
-          "homeCrest": "https://crests.football-data.org/66.png",
-          "awayId": 1076,
-          "away": "Coventry City FC",
-          "awayCrest": "https://crests.football-data.org/1076.png",
-          "seq": 0
-        },
-        {
           "id": 560674,
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "homeId": 341,
@@ -1872,7 +1858,7 @@
         {
           "id": 560678,
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "homeId": 1044,
@@ -1886,7 +1872,7 @@
         {
           "id": 560679,
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "homeId": 58,
@@ -1896,6 +1882,20 @@
           "away": "Crystal Palace FC",
           "awayCrest": "https://crests.football-data.org/354.png",
           "seq": 0
+        },
+        {
+          "id": 560673,
+          "utcDate": "2026-12-05T16:35:00Z",
+          "status": "IN_PLAY",
+          "matchday": 14,
+          "stage": "REGULAR_SEASON",
+          "homeId": 66,
+          "home": "Manchester United FC",
+          "homeCrest": "https://crests.football-data.org/66.png",
+          "awayId": 1076,
+          "away": "Coventry City FC",
+          "awayCrest": "https://crests.football-data.org/1076.png",
+          "seq": 1
         },
         {
           "id": 560680,
@@ -8760,7 +8760,7 @@
         {
           "id": 565875,
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "stage": "REGULAR_SEASON",
           "homeId": 28,
@@ -8774,7 +8774,7 @@
         {
           "id": 565877,
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "stage": "REGULAR_SEASON",
           "homeId": 3,
@@ -8788,7 +8788,7 @@
         {
           "id": 565879,
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "stage": "REGULAR_SEASON",
           "homeId": 721,
@@ -8802,7 +8802,7 @@
         {
           "id": 565881,
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "stage": "REGULAR_SEASON",
           "homeId": 17,
@@ -8816,7 +8816,7 @@
         {
           "id": 565883,
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "stage": "REGULAR_SEASON",
           "homeId": 16,
@@ -13639,7 +13639,7 @@
         {
           "id": 564772,
           "utcDate": "2026-12-05T13:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "homeId": 5335,
@@ -13653,7 +13653,7 @@
         {
           "id": 564777,
           "utcDate": "2026-12-05T15:15:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "homeId": 87,
@@ -18812,7 +18812,7 @@
         {
           "id": 558507,
           "utcDate": "2026-12-05T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "homeId": 5911,
@@ -23831,7 +23831,7 @@
         {
           "id": 559606,
           "utcDate": "2026-12-05T16:15:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 13,
           "stage": "REGULAR_SEASON",
           "homeId": 521,
