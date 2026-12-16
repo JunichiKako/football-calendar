@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T04:17:19.721Z",
+  "fetchedAt": "2026-12-16T03:21:06.352Z",
   "season": 2026,
   "leagues": [
     {
@@ -2096,7 +2096,7 @@
         {
           "id": 560684,
           "utcDate": "2026-12-14T20:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "homeId": 322,
@@ -13905,7 +13905,7 @@
         {
           "id": 564778,
           "utcDate": "2026-12-14T20:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "homeId": 80,
@@ -19050,7 +19050,7 @@
         {
           "id": 558497,
           "utcDate": "2026-12-14T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "homeId": 102,
@@ -19064,7 +19064,7 @@
         {
           "id": 558496,
           "utcDate": "2026-12-14T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "homeId": 109,
