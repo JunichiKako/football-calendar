@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T00:05:12.830Z",
+  "fetchedAt": "2026-12-23T15:23:00.738Z",
   "season": 2026,
   "leagues": [
     {
@@ -14239,20 +14239,6 @@
           "seq": 1
         },
         {
-          "id": 564817,
-          "utcDate": "2027-01-09T17:30:00Z",
-          "status": "TIMED",
-          "matchday": 19,
-          "stage": "REGULAR_SEASON",
-          "homeId": 95,
-          "home": "Valencia CF",
-          "homeCrest": "https://crests.football-data.org/95.png",
-          "awayId": 84,
-          "away": "Málaga CF",
-          "awayCrest": "https://crests.football-data.org/84.png",
-          "seq": 3
-        },
-        {
           "id": 564810,
           "utcDate": "2027-01-09T20:00:00Z",
           "status": "TIMED",
@@ -14293,6 +14279,20 @@
           "away": "Real Betis Balompié",
           "awayCrest": "https://crests.football-data.org/90.png",
           "seq": 1
+        },
+        {
+          "id": 564817,
+          "utcDate": "2027-01-10T15:15:00Z",
+          "status": "TIMED",
+          "matchday": 19,
+          "stage": "REGULAR_SEASON",
+          "homeId": 95,
+          "home": "Valencia CF",
+          "homeCrest": "https://crests.football-data.org/95.png",
+          "awayId": 84,
+          "away": "Málaga CF",
+          "awayCrest": "https://crests.football-data.org/84.png",
+          "seq": 4
         },
         {
           "id": 564808,
@@ -19804,18 +19804,18 @@
           "seq": 1
         },
         {
-          "id": 558436,
+          "id": 558432,
           "utcDate": "2027-01-23T14:00:00Z",
           "status": "TIMED",
           "matchday": 21,
           "stage": "REGULAR_SEASON",
-          "homeId": 107,
-          "home": "Genoa CFC",
-          "homeCrest": "https://crests.football-data.org/107.png",
-          "awayId": 112,
-          "away": "Parma Calcio 1913",
-          "awayCrest": "https://crests.football-data.org/112.png",
-          "seq": 1
+          "homeId": 99,
+          "home": "ACF Fiorentina",
+          "homeCrest": "https://crests.football-data.org/99.png",
+          "awayId": 471,
+          "away": "US Sassuolo Calcio",
+          "awayCrest": "https://crests.football-data.org/471.png",
+          "seq": 2
         },
         {
           "id": 558431,
@@ -19846,18 +19846,18 @@
           "seq": 1
         },
         {
-          "id": 558432,
+          "id": 558436,
           "utcDate": "2027-01-24T11:30:00Z",
           "status": "TIMED",
           "matchday": 21,
           "stage": "REGULAR_SEASON",
-          "homeId": 99,
-          "home": "ACF Fiorentina",
-          "homeCrest": "https://crests.football-data.org/99.png",
-          "awayId": 471,
-          "away": "US Sassuolo Calcio",
-          "awayCrest": "https://crests.football-data.org/471.png",
-          "seq": 1
+          "homeId": 107,
+          "home": "Genoa CFC",
+          "homeCrest": "https://crests.football-data.org/107.png",
+          "awayId": 112,
+          "away": "Parma Calcio 1913",
+          "awayCrest": "https://crests.football-data.org/112.png",
+          "seq": 2
         },
         {
           "id": 558437,
