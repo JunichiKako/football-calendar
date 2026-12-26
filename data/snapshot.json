@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T23:38:41.239Z",
+  "fetchedAt": "2026-12-26T14:35:43.853Z",
   "season": 2026,
   "leagues": [
     {
@@ -2250,7 +2250,7 @@
         {
           "id": 560702,
           "utcDate": "2026-12-26T12:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "homeId": 58,
