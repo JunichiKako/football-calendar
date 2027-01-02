@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T01:00:46.577Z",
+  "fetchedAt": "2027-01-02T14:58:31.724Z",
   "season": 2026,
   "leagues": [
     {
@@ -2530,7 +2530,7 @@
         {
           "id": 560724,
           "utcDate": "2027-01-01T20:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "homeId": 341,
@@ -2544,7 +2544,7 @@
         {
           "id": 560730,
           "utcDate": "2027-01-02T12:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "homeId": 397,
@@ -19218,7 +19218,7 @@
         {
           "id": 558473,
           "utcDate": "2027-01-02T11:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "homeId": 104,
@@ -19232,7 +19232,7 @@
         {
           "id": 558474,
           "utcDate": "2027-01-02T14:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "homeId": 586,
@@ -19246,7 +19246,7 @@
         {
           "id": 558478,
           "utcDate": "2027-01-02T14:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "homeId": 99,
@@ -24711,20 +24711,6 @@
           "seq": 0
         },
         {
-          "id": 559541,
-          "utcDate": "2027-02-13T00:00:00Z",
-          "status": "SCHEDULED",
-          "matchday": 20,
-          "stage": "REGULAR_SEASON",
-          "homeId": 1045,
-          "home": "Paris FC",
-          "homeCrest": "https://crests.football-data.org/1045.png",
-          "awayId": 531,
-          "away": "ES Troyes AC",
-          "awayCrest": "https://crests.football-data.org/531.png",
-          "seq": 0
-        },
-        {
           "id": 559542,
           "utcDate": "2027-02-13T00:00:00Z",
           "status": "SCHEDULED",
@@ -24736,48 +24722,6 @@
           "awayId": 524,
           "away": "Paris Saint-Germain FC",
           "awayCrest": "https://crests.football-data.org/524.png",
-          "seq": 0
-        },
-        {
-          "id": 559543,
-          "utcDate": "2027-02-13T00:00:00Z",
-          "status": "SCHEDULED",
-          "matchday": 20,
-          "stage": "REGULAR_SEASON",
-          "homeId": 525,
-          "home": "FC Lorient",
-          "homeCrest": "https://crests.football-data.org/525.png",
-          "awayId": 533,
-          "away": "Le Havre AC",
-          "awayCrest": "https://crests.football-data.org/533.png",
-          "seq": 0
-        },
-        {
-          "id": 559544,
-          "utcDate": "2027-02-13T00:00:00Z",
-          "status": "SCHEDULED",
-          "matchday": 20,
-          "stage": "REGULAR_SEASON",
-          "homeId": 519,
-          "home": "AJ Auxerre",
-          "homeCrest": "https://crests.football-data.org/519.png",
-          "awayId": 576,
-          "away": "RC Strasbourg Alsace",
-          "awayCrest": "https://crests.football-data.org/576.png",
-          "seq": 0
-        },
-        {
-          "id": 559545,
-          "utcDate": "2027-02-13T00:00:00Z",
-          "status": "SCHEDULED",
-          "matchday": 20,
-          "stage": "REGULAR_SEASON",
-          "homeId": 511,
-          "home": "Toulouse FC",
-          "homeCrest": "https://crests.football-data.org/511.png",
-          "awayId": 548,
-          "away": "AS Monaco FC",
-          "awayCrest": "https://crests.football-data.org/548.png",
           "seq": 0
         },
         {
@@ -24821,6 +24765,62 @@
           "away": "Racing Club de Lens",
           "awayCrest": "https://crests.football-data.org/546.png",
           "seq": 0
+        },
+        {
+          "id": 559541,
+          "utcDate": "2027-02-13T19:45:00Z",
+          "status": "TIMED",
+          "matchday": 20,
+          "stage": "REGULAR_SEASON",
+          "homeId": 1045,
+          "home": "Paris FC",
+          "homeCrest": "https://crests.football-data.org/1045.png",
+          "awayId": 531,
+          "away": "ES Troyes AC",
+          "awayCrest": "https://crests.football-data.org/531.png",
+          "seq": 1
+        },
+        {
+          "id": 559543,
+          "utcDate": "2027-02-13T19:45:00Z",
+          "status": "TIMED",
+          "matchday": 20,
+          "stage": "REGULAR_SEASON",
+          "homeId": 525,
+          "home": "FC Lorient",
+          "homeCrest": "https://crests.football-data.org/525.png",
+          "awayId": 533,
+          "away": "Le Havre AC",
+          "awayCrest": "https://crests.football-data.org/533.png",
+          "seq": 1
+        },
+        {
+          "id": 559544,
+          "utcDate": "2027-02-13T19:45:00Z",
+          "status": "TIMED",
+          "matchday": 20,
+          "stage": "REGULAR_SEASON",
+          "homeId": 519,
+          "home": "AJ Auxerre",
+          "homeCrest": "https://crests.football-data.org/519.png",
+          "awayId": 576,
+          "away": "RC Strasbourg Alsace",
+          "awayCrest": "https://crests.football-data.org/576.png",
+          "seq": 1
+        },
+        {
+          "id": 559545,
+          "utcDate": "2027-02-14T14:00:00Z",
+          "status": "TIMED",
+          "matchday": 20,
+          "stage": "REGULAR_SEASON",
+          "homeId": 511,
+          "home": "Toulouse FC",
+          "homeCrest": "https://crests.football-data.org/511.png",
+          "awayId": 548,
+          "away": "AS Monaco FC",
+          "awayCrest": "https://crests.football-data.org/548.png",
+          "seq": 1
         },
         {
           "id": 559531,
